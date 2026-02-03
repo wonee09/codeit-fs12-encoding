@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="iso-8859-1" />
+    <title>인코딩 테스트 - 글자 깨짐 예시</title>
+  </head>
+  <body>
+    <h1>글자가 깨지는 예시 (Before)</h1>
+    <p>이 페이지는 <strong>잘못된 문자 인코딩</strong>을 사용하고 있습니다.</p>
+    <p>
+      파일은 UTF-8로 저장되었지만, meta 태그에서 ISO-8859-1(서유럽 문자셋)으로
+      해석하라고 선언했기 때문에 브라우저가 한글 바이트를 잘못 해석하여 깨진
+      문자(외계어)가 출력됩니다.
+    </p>
+    <hr />
+    <p>한글 문장: 안녕하세요. 인코딩과 디코딩을 이해해 봅시다.</p>
+    <p>영문은 정상: Hello, Encoding Test.</p>
+  </body>
+</html>
